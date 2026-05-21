@@ -1,0 +1,66 @@
+    /*
+    Tipos de selectores: dentro de css hay 4 tipos de selectores 
+    selector universal: aplica estilos a todo el documento
+    selector atributo o etiqueta: aplica estilos a todas las etiqutas que llevan ese nombre
+    selector tipo clase: aplica estilos a todas las etiquetas que tengan esa clase
+    selector tipo id: aplica estilos a la etiqueta que tenga ese id, este tipo de selector se lo puede usar una sola vez con html y se puede aplicar a todas la etiqutas que tienen esa clase
+
+    /*le damos estilos al body*/
+    body {
+        /*Tipo de letra*/
+        font-family: Arial;
+        /*color de fondo del body*/
+        background: #f4f4f4;
+        /*Márgenes internos del contenedor body*/
+        padding: 40px;
+    }
+
+    /*Voy a dar estilos a un contenedor con la clase container*/
+    .container {
+        /*Le damos una anchura al contenedor*/
+        width: 400px;
+        /*Colocamos el formulario en el centro de la página*/
+        margin: auto;
+        /*Le damos un color solo al contenedor*/
+        background: #9a4f8b;
+        /*Bordes internos*/
+        padding: 30px;
+        /*Bordes redondeados*/
+        border-radius: 10px;
+
+    }
+
+    /*le damos estilos a nuestros imputs*/
+    input {
+        /*Le damos una anchura a los imputs, utilizamos medidas relativas : Dentro de css
+            existe 2 tipos de medidas, relativas y absolutas 
+            Las medidas relativas cambian a conveniencia del tamaño de la pantalla, para estas medidas utilizamos el %
+            Las medidas absolutas no cambian, el tamaño de los componentes están siempre fijos y no importa el tamaño de la pantalla*/
+        width: 100%;
+        /*le damos bordes internos*/
+        padding: 10px;
+        /*le damos márgenes superiores*/
+        margin-top: 10px;
+    }
+    /*le damos estilos al botón*/
+    button {
+        margin-top: 20px;
+        width: 100%;
+        padding: 10px;
+        background-color: #ae8bb4;
+        /*le damos color a la letra*/
+        color: white;
+        /*quito los bordes*/
+        border: none;
+        /*cambio el tipo de cursor*/
+        cursor: pointer;
+
+    }
+    /*le damos estilos al contenerdor donde se muestra el resultado*/
+    .resultado {
+        margin-top: 20px;
+        background-color: #ae8bb4;
+        color: rgb(135, 130, 134);
+        padding: 15px;
+        border-radius: 5px;
+    }
